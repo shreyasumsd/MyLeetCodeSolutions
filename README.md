@@ -7,3 +7,23 @@ This repository contains my Java solutions to LeetCode problems. I'm using it to
 **Platform:** [LeetCode](https://leetcode.com/)
 
 Learning and improving one problem at a time.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+## Hash Table
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+## Math
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+<!---LeetCode Topics End-->
