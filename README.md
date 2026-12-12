@@ -14,6 +14,7 @@ Learning and improving one problem at a time.
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+| [1929-concatenation-of-array](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,4 +27,8 @@ Learning and improving one problem at a time.
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
