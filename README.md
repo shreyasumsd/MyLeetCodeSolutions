@@ -19,10 +19,12 @@ Learning and improving one problem at a time.
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0013-roman-to-integer) |
 | [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0013-roman-to-integer) |
 | [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -36,4 +38,8 @@ Learning and improving one problem at a time.
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0027-remove-element) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
