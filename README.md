@@ -25,6 +25,7 @@ Learning and improving one problem at a time.
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0050-powx-n) |
 | [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -51,4 +52,8 @@ Learning and improving one problem at a time.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0020-valid-parentheses) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
