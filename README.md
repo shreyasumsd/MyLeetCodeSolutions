@@ -13,6 +13,7 @@ Learning and improving one problem at a time.
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0027-remove-element) |
 | [1512-number-of-good-pairs](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1929-concatenation-of-array) |
@@ -38,6 +39,7 @@ Learning and improving one problem at a time.
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0027-remove-element) |
 ## String
 |  |
