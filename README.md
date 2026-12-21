@@ -58,4 +58,8 @@ Learning and improving one problem at a time.
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0050-powx-n) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
