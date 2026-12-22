@@ -62,4 +62,5 @@ Learning and improving one problem at a time.
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/0175-combine-two-tables) |
+| [1729-find-followers-count](https://github.com/shreyasumsd/MyLeetCodeSolutions/tree/master/1729-find-followers-count) |
 <!---LeetCode Topics End-->
